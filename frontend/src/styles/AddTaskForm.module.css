@@ -1,0 +1,140 @@
+.addTaskForm {
+  padding: 20px;
+}
+
+.addTaskForm h3 {
+  margin-bottom: 20px;
+  color: #495057;
+  font-weight: 600;
+}
+
+.restricted {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.restrictionMessage {
+  color: #ffc107;
+  font-weight: 500;
+  padding: 15px;
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 6px;
+}
+
+.taskInputGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.taskInput {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.taskInput:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.taskInput:disabled {
+  background: #e9ecef;
+  opacity: 0.7;
+}
+
+.removeTaskButton {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #dc3545;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.removeTaskButton:hover:not(:disabled) {
+  background: #c82333;
+}
+
+.removeTaskButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.formActions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.addInputButton {
+  background: #17a2b8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.addInputButton:hover:not(:disabled) {
+  background: #138496;
+}
+
+.submitTasksButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.submitTasksButton:hover:not(:disabled) {
+  background: #1e7e34;
+}
+
+.submitTasksButton:disabled,
+.addInputButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .taskInputGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .removeTaskButton {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+  }
+  
+  .formActions {
+    flex-direction: column;
+  }
+  
+  .addInputButton,
+  .submitTasksButton {
+    width: 100%;
+  }
+}
